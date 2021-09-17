@@ -1,3 +1,18 @@
+## The Main Approaches to Natural Language Processing Tasks 
+Tags: Machine Learning, Neural Networks, NLP, Text Classification
+
+Let's have a look at the main approaches to NLP tasks that we have at our disposal. We will then have a look at the concrete NLP tasks we can tackle with said approaches.
+
+http://bit.ly/2EDx9iv
+
+## A Framework for Approaching Textual Data Science Tasks 
+
+Although NLP and text mining are not the same thing, they are closely related, deal with the same raw data type, and have some crossover in their uses. Let's discuss the steps in approaching these types of tasks.
+
+http://bit.ly/2K1aOJi
+
+Tags: Modeling, Natural Language Processing, NLP, Text Analytics, Text Mining
+
 ## Application of BERT : Sentence semantic similarity 
 
 https://bit.ly/2XtMqfW
