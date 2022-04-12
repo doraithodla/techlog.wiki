@@ -6,6 +6,7 @@ This is a place for tech notes on my daily reads.
 * [[Why maintain a techlog?]]
 * [[Tracking Technology Trends]]
 * [[Book References]]
+* [[Book Notes]]
 * [[On Tech Writing]]
 * [[NLP Related]]
 
