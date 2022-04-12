@@ -10,7 +10,9 @@ Quotes
 *   Thanks to higher-order functions, you should practically never have to write loops or explicit recursion. When you need to iterate over a collection, use a function such as map or filter instead. 
 *   Structuring and destructuring data
 
-I am pausing here due to cognitive overload. I need to practice a bit before coming back to continue :)
+## I am pausing here 
+- It is not a simple single click install on Windows. Till it achieves that status, may not be worth using it
+- Want to build a lot of small projects (inspired by [[The Joy of Building Small Projoects]] in Python and Flask first)
 
 Todo
 
